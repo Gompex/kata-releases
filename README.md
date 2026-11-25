@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.20.0** - 0.5.20: Bard review (Pitch Perfect, Barrage on 2 targets, Apex timing); MP checks
+Current version: **0.5.21.0** - 0.5.21: BLM AoE Transpose timing - waits for Transpose instead of flipping
