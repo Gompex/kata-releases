@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.22.0** - 0.5.22: RDM Moulinet combo, Impact at 2 targets, Swiftcast, movement, proc and mana logic; instant casts on the timeline (RDM Dualcast, BLM Firestarter/Triplecast)
+Current version: **0.5.23.0** - 0.5.23: RDM melee combo continues (Dawntrail's second Enchanted Riposte/Zwerchhau/Redoublement IDs recognised)
