@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.26.0** - 0.5.26: NIN mudras no longer collapse to Ninjutsu after the first mudra
+Current version: **0.5.27.0** - 0.5.27: SAM Kenki/Meditation by level, Iaijutsu 1.8s before 74, Meikyo for Higanbana (76-89)
