@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.25.0** - 0.5.25: colour-coded positionals (flank orange / rear light blue, FLANK/REAR tag, True North grey, optional position check)
+Current version: **0.5.26.0** - 0.5.26: NIN mudras no longer collapse to Ninjutsu after the first mudra
