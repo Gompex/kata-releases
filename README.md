@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.29.0** - 0.5.29: MNK AoE thresholds by level, Celestial Revolution opens Solar, pre-pull Meditation + Form Shift
+Current version: **0.5.30.0** - 0.5.30: MNK Form Shift only suggested when it helps (not already in Opo-opo form / Formless Fist)
