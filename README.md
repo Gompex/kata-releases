@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.28.0** - 0.5.28: SAM opener skipped when you already have Sen; held Kaeshi used before the next Iaijutsu replaces it
+Current version: **0.5.29.0** - 0.5.29: MNK AoE thresholds by level, Celestial Revolution opens Solar, pre-pull Meditation + Form Shift
