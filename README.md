@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.31.0** - 0.5.31: PCT Hyperphantasia + Rainbow Drip in the burst, White Paint/Palette by level, motif and Rainbow Drip cast times
+Current version: **0.5.32.0** - 0.5.32: PCT no Hammer Motif during Hammer Time, no Starry Sky Motif during Starry Muse
