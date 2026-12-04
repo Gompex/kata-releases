@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.30.0** - 0.5.30: MNK Form Shift only suggested when it helps (not already in Opo-opo form / Formless Fist)
+Current version: **0.5.31.0** - 0.5.31: PCT Hyperphantasia + Rainbow Drip in the burst, White Paint/Palette by level, motif and Rainbow Drip cast times
