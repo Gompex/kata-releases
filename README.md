@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.32.0** - 0.5.32: PCT no Hammer Motif during Hammer Time, no Starry Sky Motif during Starry Muse
+Current version: **0.5.33.0** - 0.5.33: base classes (GLA, PGL, MRD, LNC, ARC, CNJ, THM, ACN, ROG) use their job's rules with only the class's skills
