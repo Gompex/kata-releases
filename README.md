@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.33.0** - 0.5.33: base classes (GLA, PGL, MRD, LNC, ARC, CNJ, THM, ACN, ROG) use their job's rules with only the class's skills
+Current version: **0.5.34.0** - 0.5.34: Duty Support / Trust NPCs no longer counted as enemies
