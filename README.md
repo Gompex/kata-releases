@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.35.0** - 0.5.35: BLM no longer goes blank in Umbral Ice with low MP; strip looks ahead (later slots only) when nothing fits right now
+Current version: **0.5.36.0** - 0.5.36: BLM Umbral Ice fixed properly - Fire III as soon as Umbral Ice III + 3 hearts (no stray Blizzard); Blizzard only to climb from Umbral Ice I/II
