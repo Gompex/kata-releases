@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.34.0** - 0.5.34: Duty Support / Trust NPCs no longer counted as enemies
+Current version: **0.5.35.0** - 0.5.35: BLM no longer goes blank in Umbral Ice with low MP; strip looks ahead (later slots only) when nothing fits right now
