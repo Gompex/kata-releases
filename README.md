@@ -19,4 +19,4 @@ This repository only holds the release zips and `repo.json` for Dalamud. The sou
 
 New versions arrive like any other plugin update.
 
-Current version: **0.5.36.0** - 0.5.36: BLM Umbral Ice fixed properly - Fire III as soon as Umbral Ice III + 3 hearts (no stray Blizzard); Blizzard only to climb from Umbral Ice I/II
+Current version: **0.5.37.0** - Instant casts for Paladin and Astrologian, correct GCD length for Monk and long GCDs, Summoner movement, hidden in PvP, stricter no-automation guard

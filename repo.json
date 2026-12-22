@@ -3,7 +3,7 @@
         "Author":  "Dawid",
         "Name":  "Kata",
         "InternalName":  "Kata",
-        "AssemblyVersion":  "0.5.36.0",
+        "AssemblyVersion":  "0.5.37.0",
         "Description":  "Shows your next GCDs and oGCD weaves, explains each suggestion and warns when your burst drifts from the party\u0027s raid buffs. Rotations live in editable JSON files. Kata never presses, queues or replaces actions, never edits hotbars and never changes your target. Works alongside XIVCombo.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -20,12 +20,12 @@
         "Punchline":  "Suggestion-only rotation helper: what to press next, and why.",
         "AcceptsFeedback":  true,
         "RepoUrl":  "https://github.com/Gompex/kata-releases",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Gompex/kata-releases/main/plugins/Kata/Kata-0.5.36.0.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Gompex/kata-releases/main/plugins/Kata/Kata-0.5.36.0.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Gompex/kata-releases/main/plugins/Kata/Kata-0.5.36.0.zip",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Gompex/kata-releases/main/plugins/Kata/Kata-0.5.37.0.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Gompex/kata-releases/main/plugins/Kata/Kata-0.5.37.0.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Gompex/kata-releases/main/plugins/Kata/Kata-0.5.37.0.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "LastUpdate":  1797286258,
-        "Changelog":  "0.5.36: BLM Umbral Ice fixed properly - Fire III as soon as Umbral Ice III + 3 hearts (no stray Blizzard); Blizzard only to climb from Umbral Ice I/II"
+        "LastUpdate":  1797901737,
+        "Changelog":  "Instant casts for Paladin and Astrologian, correct GCD length for Monk and long GCDs, Summoner movement, hidden in PvP, stricter no-automation guard"
     }
 ]
